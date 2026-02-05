@@ -1,0 +1,4 @@
+G:\Andra år\DT191G-Webbutveckling med .NET\Moment1\demo\BlazorDemo2\release\wwwroot\index.html
+G:\Andra år\DT191G-Webbutveckling med .NET\Moment1\demo\BlazorDemo2\release\BlazorDemo2.runtimeconfig.json
+G:\Andra år\DT191G-Webbutveckling med .NET\Moment1\demo\BlazorDemo2\release\dotnet.js
+G:\Andra år\DT191G-Webbutveckling med .NET\Moment1\demo\BlazorDemo2\release\web.config
